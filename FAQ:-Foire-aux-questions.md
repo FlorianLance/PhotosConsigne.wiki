@@ -12,3 +12,7 @@ Ce message est du à une mise à jour manquante de Windows, ce qui arrive géné
 PhotosConsigne ne peut pas être lancé directement depuis une archive, celle-ci doit-être extraite avant. Si vous utilisez WinRar, faites un clic droit sur l'archive et choisissez "Extraire ici" ou "Extraire vers" pour effectuer l'extraction, le dossier du programme sera créé et vous pourrez ainsi le lancer.
 
 ***
+
+* _Je suis sur Windows et j'ai téléchargé le programme, mais je ne trouve pas de fichier exécutable dans le dossier._
+
+Vous avez probablement téléchargé une version Linux du programme, veuillez recommencer avec la version Windows [(Téléchargements)](https://github.com/FlorianLance/PhotosConsigne/wiki/T%C3%A9l%C3%A9chargements).
