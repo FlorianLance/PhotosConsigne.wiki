@@ -5,7 +5,7 @@
 
 **VERSION LINUX**
 
-* Ubuntu : : [Lien de téléchargement](https://github.com/FlorianLance/PhotosConsigne/files/545667/PhotosConsigne.2.1-x64.tar.gz)
+* Ubuntu : [Lien de téléchargement](https://github.com/FlorianLance/PhotosConsigne/files/545667/PhotosConsigne.2.1-x64.tar.gz)
 
 **POUR MAC**
 
