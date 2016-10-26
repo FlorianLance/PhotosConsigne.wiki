@@ -3,7 +3,7 @@
 
 * Windows XP / 7 / 8 / 10 : [Lien de téléchargement](https://github.com/FlorianLance/PhotosConsigne/files/539421/PhotosConsigne.2.1-x86.zip)
 
-**VERSION LINUX**
+**POUR LINUX**
 
 * Ubuntu : [Lien de téléchargement](https://github.com/FlorianLance/PhotosConsigne/files/545667/PhotosConsigne.2.1-x64.tar.gz)
 
