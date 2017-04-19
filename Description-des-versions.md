@@ -1,6 +1,6 @@
-**Versions 2.1a (à venir)**
-* nombre maximum d'image par pages passé à 50x50
-* quand on affiche le nom de l'image à la place de la consigne, l'extension du fichier n'est plus incluse
+**Versions 2.1a**
+*     nombre maximum d'image par pages passé à 50x50
+*     quand on affiche le nom de l'image à la place de la consigne, l'extension du fichier n'est plus incluse
 
 **Version 2.1**
 *     correction erreurs typo
