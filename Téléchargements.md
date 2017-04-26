@@ -1,10 +1,12 @@
 ## Dernière version
+# Portable (juste un dossier sans installation à effectuer, idéal pour les clef usb)
+* Windows 7/8/10 : [version 3.0 (x64)](https://github.com/FlorianLance/PhotosConsigne/files/958896/PhotosConsigne.3.0.zip) 
+* Windows XP : à venir
+* Ubuntu : à venir
+* MacOS 10 : si je trouve un mac
 
-...
-
-## Anciennes versions
-
-* Windows 7/8/10 : [version 2.1 x86](https://github.com/FlorianLance/PhotosConsigne/files/539421/PhotosConsigne.2.1-x86.zip) | [version 2.1 x64](https://github.com/FlorianLance/PhotosConsigne/files/539422/PhotosConsigne.2.1-x64.zip)
-* Windows XP : [version 2.1 x86](https://github.com/FlorianLance/PhotosConsigne/files/539421/PhotosConsigne.2.1-x86.zip)
-* Ubuntu : [version 2.1 x64](https://github.com/FlorianLance/PhotosConsigne/files/545667/PhotosConsigne.2.1-x64.tar.gz)
-* MacOS 10 : [version 2.1 x64](https://github.com/FlorianLance/PhotosConsigne/files/553179/PhotosConsigne.x64-mac.zip)
+# Installeur
+* Windows 7/8/10 : à venir
+* Windows XP : à venir
+* Ubuntu : à venir
+* MacOS 10 : si je trouve un mac
