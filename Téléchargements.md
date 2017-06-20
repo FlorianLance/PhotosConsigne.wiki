@@ -7,5 +7,3 @@
 
 ## Installeur
 * Windows 7/8/10 : à venir
-* Ubuntu : à venir
-* MacOS 10 : à venir
